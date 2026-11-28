@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-28T07:38:47+09:00",
+  "updated_at": "2026-11-29T06:40:47+09:00",
   "posts": [
+    {
+      "id": "18101529419658585",
+      "content_id": "a7a1fdd8",
+      "timestamp": "2026-11-28T19:48:23+0000",
+      "type": "lotto",
+      "format": "lotto_result",
+      "text": "1252회 당첨번호 나왔다\n\n9 · 19 · 23 · 28 · 33 · 44 +  43\n\n1등 16명 · 1인당 17.6억원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgTCrMMD4aw",
+      "views": 157,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "17973318621194818",
       "content_id": "97ee640a",
@@ -1240,8 +1258,8 @@
       "quotes": 0,
       "shares": 0,
       "score": 2,
-      "link_clicks": 1,
-      "click_rate": 0.55
+      "link_clicks": 0,
+      "click_rate": 0.0
     },
     {
       "id": "17912225271538747",
@@ -1782,24 +1800,6 @@
       "score": 2,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "17966439840183897",
-      "content_id": "be891b4f",
-      "timestamp": "2026-09-26T16:10:21+0000",
-      "type": "lotto",
-      "format": "lotto_result",
-      "text": "1243회 당첨번호 나왔다\n\n9 · 18 · 24 · 38 · 43 · 44 +  35\n\n1등 12명 · 1인당 25.9억원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DdwbpEqkRKu",
-      "views": 784,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
@@ -1841,7 +1841,7 @@
     "th_20261017_lotto": 24,
     "th_20261016_fortune": 0,
     "th_20261015_deal": 0,
-    "th_20261014_fortune": 1,
+    "th_20261014_fortune": 0,
     "th_20261013_relation": 0,
     "th_20261012_fortune": 0,
     "th_20261011_relation": 0,
@@ -1916,7 +1916,7 @@
     "af6309ec": 24,
     "af21a747": 0,
     "c2ccca3f": 0,
-    "8ab420d5": 1,
+    "8ab420d5": 0,
     "f1486290": 0,
     "559eb640": 0,
     "14ebf5f6": 0,

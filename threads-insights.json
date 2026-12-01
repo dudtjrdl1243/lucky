@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-30T06:40:38+09:00",
+  "updated_at": "2026-12-01T13:36:36+09:00",
   "posts": [
+    {
+      "id": "18383063347243860",
+      "content_id": "5d52bc9f",
+      "timestamp": "2026-11-30T03:21:18+0000",
+      "type": "fortune",
+      "format": "astro_context",
+      "text": "오늘은 무신\n운세 읽기 전에 오늘 마음에 걸리는 일 하나 떠올려봄\n무슨 항목부터 볼지가 달라짐",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgWbT0xjE1D",
+      "views": 111,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "17941371966128321",
       "content_id": "2c37b87c",
@@ -9,7 +27,7 @@
       "format": "easy_question",
       "text": "일주일 중 제일 좋아하는 순간\n금요일 밤 vs 토요일 아침\n아직 아무것도 안 했다는 게 좋음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgVVn6nmqbx",
-      "views": 270,
+      "views": 274,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -27,7 +45,7 @@
       "format": "easy_question",
       "text": "연락 횟수는 그대로인데 말투가 달라지면\n바로 물어봄 vs 조금 더 지켜봄\n어느 쪽이 덜 후회할까",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgT0Dm_juLv",
-      "views": 154,
+      "views": 161,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -45,7 +63,7 @@
       "format": "lotto_result",
       "text": "1252회 당첨번호 나왔다\n\n9 · 19 · 23 · 28 · 33 · 44 +  43\n\n1등 16명 · 1인당 17.6억원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgTCrMMD4aw",
-      "views": 181,
+      "views": 182,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
@@ -1782,27 +1800,10 @@
       "score": 2,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "18111100951872774",
-      "content_id": "cc843292",
-      "timestamp": "2026-09-27T15:12:07+0000",
-      "type": "tips",
-      "format": "short_observation",
-      "text": "창문 열어두니까 바람이 좀 들어온다\n이제 좀 살 것 같다",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Ddy5xyQG1y6",
-      "views": 336,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 0,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261130_fortune": 0,
     "th_20261129_relation": 0,
     "th_20261124_relation": 0,
     "th_20261123_fortune": 0,
@@ -1879,6 +1880,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "5d52bc9f": 0,
     "ad82af33": 0,
     "97ee640a": 0,
     "895e1047": 0,

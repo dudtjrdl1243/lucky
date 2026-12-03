@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-02T21:24:13+09:00",
+  "updated_at": "2026-12-04T01:28:03+09:00",
   "posts": [
+    {
+      "id": "18360819685170792",
+      "content_id": "060eef36",
+      "timestamp": "2026-12-02T17:23:06+0000",
+      "type": "deal",
+      "format": "easy_question",
+      "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 25개 중\n2만원 아래 상품만 골라봄\n\n· 이니스프리 노세범 미네랄 파우더 5g 9,900원\n· 인라이프 국내 제조 ZooPark 포켓용 핫… 9,900원\n· 고추장진미채 11,900원\n\n뭐가 제일 쓸모 있어 보임?",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgdFOcJIGTv",
+      "views": 34,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "18127532374933242",
       "content_id": "0e2190ca",
@@ -10,12 +28,12 @@
       "text": "계좌이체할 때 메모에 용도 적어두기\n몇 달 뒤 거래내역만 봐도 바로 기억남\n\n숫자만 남으면 진짜 아무 생각도 안 남",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgbE3c2lFY1",
       "views": 115,
-      "likes": 1,
+      "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "score": 1,
+      "score": 0,
       "link_clicks": 0,
       "click_rate": 0.0
     },
@@ -1782,27 +1800,10 @@
       "score": 2,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "17897093952397278",
-      "content_id": "57111bd1",
-      "timestamp": "2026-09-29T10:42:56+0000",
-      "type": "daily",
-      "format": "useful_note",
-      "text": "청소기 필터를 씻었다면 완전히 말린 뒤 끼우기\n겉만 말라 보여도 안쪽은 축축할 수 있음\n\n급하면 여분 필터 하나가 편함",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dd3kkAoGy2M",
-      "views": 126,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 0,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261203_deal": 0,
     "th_20261201_relation": 0,
     "th_20261130_fortune": 0,
     "th_20261129_relation": 0,
@@ -1881,6 +1882,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "060eef36": 0,
     "8c61b6f4": 0,
     "5d52bc9f": 0,
     "ad82af33": 0,

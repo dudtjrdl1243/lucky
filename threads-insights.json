@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-04T01:28:03+09:00",
+  "updated_at": "2026-12-05T06:57:34+09:00",
   "posts": [
+    {
+      "id": "18657942958037716",
+      "content_id": "0b9e7547",
+      "timestamp": "2026-12-04T05:15:45+0000",
+      "type": "tips",
+      "format": "short_observation",
+      "text": "장보기 목록은 물건 이름만 쓰지 말고\n냉장·냉동·생활용품 순으로 묶기\n\n매장을 되돌아가는 횟수가 줄어듦",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgg7lDjFD6r",
+      "views": 274,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 0,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
+    {
+      "id": "18114365816282831",
+      "content_id": "85da844f",
+      "timestamp": "2026-12-03T21:29:11+0000",
+      "type": "fortune",
+      "format": "fortune_question",
+      "text": "별자리 운세 볼 때\n잘될 일보다 조심할 부분부터 읽는 사람?\n오늘 양자리 흐름부터 살펴봄",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DggGMBYiTJp",
+      "views": 167,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "18360819685170792",
       "content_id": "060eef36",
@@ -1764,45 +1800,10 @@
       "score": 0,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "18039092252647146",
-      "content_id": "4d7bb18e",
-      "timestamp": "2026-10-01T01:15:12+0000",
-      "type": "deal",
-      "format": "easy_question",
-      "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스에서\n2만원 아래 생필품만 세 개 골라봄\n\n· 롯데제과 아몬드초코볼 17,000원\n· 웰라쥬 리얼 히알루로닉 블루 앰플 18,900원\n· 깨끗한나라 데일리 천연펄프 키친타월 7,040원\n\n집에 마침 떨어진 거 있음?",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dd7tLCamHfY",
-      "views": 11,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
-    },
-    {
-      "id": "17896465578655602",
-      "content_id": "86baa78c",
-      "timestamp": "2026-09-30T01:15:35+0000",
-      "type": "relation",
-      "format": "easy_question",
-      "text": "운세에서 제일 먼저 보는 거\n금전운 vs 연애운 vs 일운\n나는 금전운부터 봄",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dd5IbjYGO-9",
-      "views": 626,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261204_fortune": 0,
     "th_20261203_deal": 0,
     "th_20261201_relation": 0,
     "th_20261130_fortune": 0,
@@ -1882,6 +1883,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "85da844f": 0,
     "060eef36": 0,
     "8c61b6f4": 0,
     "5d52bc9f": 0,

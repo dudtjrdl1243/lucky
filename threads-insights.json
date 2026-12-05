@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-05T06:57:34+09:00",
+  "updated_at": "2026-12-06T06:51:24+09:00",
   "posts": [
+    {
+      "id": "18110789315195269",
+      "content_id": "d84e92db",
+      "timestamp": "2026-12-05T20:12:14+0000",
+      "type": "lotto",
+      "format": "lotto_result",
+      "text": "1253회 당첨번호 나왔다\n\n6 · 12 · 16 · 20 · 32 · 41 +  18\n\n1등 16명 · 1인당 16.8억원\n\n별별운세 추천번호는 최고 2개 적중 (핫·콜드 반반)",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DglG-KMFIfg",
+      "views": 463,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "18657942958037716",
       "content_id": "0b9e7547",
@@ -27,7 +45,7 @@
       "format": "fortune_question",
       "text": "별자리 운세 볼 때\n잘될 일보다 조심할 부분부터 읽는 사람?\n오늘 양자리 흐름부터 살펴봄",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DggGMBYiTJp",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -135,7 +153,7 @@
       "format": "easy_question",
       "text": "연락 횟수는 그대로인데 말투가 달라지면\n바로 물어봄 vs 조금 더 지켜봄\n어느 쪽이 덜 후회할까",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgT0Dm_juLv",
-      "views": 161,
+      "views": 162,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -1780,24 +1798,6 @@
       "quotes": 0,
       "shares": 0,
       "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
-    },
-    {
-      "id": "17901991875598283",
-      "content_id": "88b200c6",
-      "timestamp": "2026-10-01T10:58:54+0000",
-      "type": "daily",
-      "format": "short_observation",
-      "text": "얼룩 제거제를 처음 쓰는 옷은\n눈에 안 띄는 안쪽에 먼저 시험하기\n\n얼룩보다 탈색 자국이 더 눈에 띌 수 있음",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dd8v-uXoH3j",
-      "views": 357,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 0,
       "link_clicks": 0,
       "click_rate": 0.0
     }

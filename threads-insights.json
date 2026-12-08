@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-07T06:47:06+09:00",
+  "updated_at": "2026-12-08T12:28:21+09:00",
   "posts": [
+    {
+      "id": "18122131288992975",
+      "content_id": "f363fda3",
+      "timestamp": "2026-12-07T03:22:07+0000",
+      "type": "fortune",
+      "format": "fortune_reflection",
+      "text": "오늘 별자리 상위권 양자리·사자자리·사수자리\n돈 얘기부터 볼지 관계부터 볼지\n그날 관심사가 먼저 드러나는 듯",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgoc94ZDU07",
+      "views": 246,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "18125125873955122",
       "content_id": "591b2ed1",
@@ -9,7 +27,7 @@
       "format": "short_observation",
       "text": "엄청 좋은 하루까진 아니어도\n싫은 일 하나 미루지 않고 끝냈으면 됐음\n오늘 운은 그 정도면 충분",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgnZG89HAds",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -27,7 +45,7 @@
       "format": "short_observation",
       "text": "사과를 들었는데도 마음이 안 풀리면\n더 얘기하고 싶은 건지\n시간이 필요한 건지부터 구분하기 어렵다",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgl24wdDil4",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -45,7 +63,7 @@
       "format": "lotto_result",
       "text": "1253회 당첨번호 나왔다\n\n6 · 12 · 16 · 20 · 32 · 41 +  18\n\n1등 16명 · 1인당 16.8억원\n\n별별운세 추천번호는 최고 2개 적중 (핫·콜드 반반)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DglG-KMFIfg",
-      "views": 891,
+      "views": 893,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -459,7 +477,7 @@
       "format": "easy_question",
       "text": "칭찬 들을 때 더 좋은 말\n예쁘다 멋지다 vs 오늘 한 행동 진짜 좋았다\n구체적인 칭찬은 오래 기억남",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df1EZ86ESSZ",
-      "views": 72,
+      "views": 73,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -1782,27 +1800,10 @@
       "score": 3,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "18232354543323476",
-      "content_id": "3283b55f",
-      "timestamp": "2026-10-03T16:02:36+0000",
-      "type": "lotto",
-      "format": "lotto_result",
-      "text": "1244회 당첨번호 나왔다\n\n1 · 13 · 18 · 26 · 34 · 38 +  25\n\n1등 18명 · 1인당 16억원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeCcUq6FG8S",
-      "views": 1084,
-      "likes": 1,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 3,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261207_fortune": 0,
     "th_20261206_relation": 0,
     "th_20261204_fortune": 0,
     "th_20261203_deal": 0,
@@ -1884,6 +1885,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "f363fda3": 0,
     "bde72d02": 0,
     "85da844f": 0,
     "060eef36": 0,

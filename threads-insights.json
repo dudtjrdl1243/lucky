@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-14T13:59:30+09:00",
+  "updated_at": "2026-12-15T20:20:56+09:00",
   "posts": [
+    {
+      "id": "18159345421624510",
+      "content_id": "ab20c3a9",
+      "timestamp": "2026-12-14T09:57:41+0000",
+      "type": "fortune",
+      "format": "fortune_question",
+      "text": "오늘 상위권은 토끼·호랑이·말띠\n이 셋 중 하나 있음?",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dg7LzLIG3iA",
+      "views": 559,
+      "likes": 3,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 5,
+      "link_clicks": 2,
+      "click_rate": 0.36
+    },
     {
       "id": "17916774555593997",
       "content_id": "934e4e58",
@@ -9,15 +27,15 @@
       "format": "short_observation",
       "text": "오늘 7도까지밖에 안 올랐다\n이불 밖이 위험한 계절",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dg6I0pwDZkL",
-      "views": 0,
-      "likes": 1,
+      "views": 468,
+      "likes": 2,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
-      "score": 3,
+      "score": 4,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18101375699680427",
@@ -27,15 +45,15 @@
       "format": "short_observation",
       "text": "함께 있을 때 잘 맞는 것보다\n각자 있을 때 덜 불안한 게\n더 중요하게 느껴지는 순간이 있음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dg4koL_lgl6",
-      "views": 0,
+      "views": 555,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 3,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 1,
+      "click_rate": 0.18
     },
     {
       "id": "17970764454232530",
@@ -45,7 +63,7 @@
       "format": "lotto_result",
       "text": "1254회 당첨번호 나왔다\n\n24 · 33 · 36 · 39 · 41 · 43 +  23\n\n1등 0명 · 1인당 0만원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dg2O70Dm_pm",
-      "views": 0,
+      "views": 75,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -53,7 +71,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17921100219271648",
@@ -63,7 +81,7 @@
       "format": "fortune_question",
       "text": "오늘 말띠가 1위래\n1위면 뭐 어쩌냐고?\n미뤄둔 거 하나 시작할 핑계로 쓰면 됨",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgzoKAOkWr3",
-      "views": 0,
+      "views": 196,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -71,7 +89,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18019932929973146",
@@ -81,7 +99,7 @@
       "format": "short_observation",
       "text": "가고 싶은 식당은 이름만 메모하지 말고\n지도에 저장하면서 휴무일도 같이 적기\n\n도착해서 문 닫힌 걸 보면 힘 빠짐",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgx7xSIm2G4",
-      "views": 0,
+      "views": 170,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -89,7 +107,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18151910284497145",
@@ -99,7 +117,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 24개 중\n가격 낮은 상품 3개만 적어봄\n\n· 아르누보 2027 빈센트 반 고흐 명화 벽걸… 7,900원\n· 냥묵냥묵 고양이 대용량 짜먹는 간식 60p 8,890원\n· 곰곰 모둠 해물 (냉동) 9,200원\n\n이 중에 원래 사려던 거 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgw7I7IHAf9",
-      "views": 0,
+      "views": 12,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -107,7 +125,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18085316783549621",
@@ -117,15 +135,15 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 소·원숭이·닭띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgt9MnLFlyG",
-      "views": 0,
+      "views": 2443,
       "likes": 13,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 15,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 8,
+      "click_rate": 0.33
     },
     {
       "id": "17984653446129276",
@@ -135,7 +153,7 @@
       "format": "useful_note",
       "text": "해외 숙소 주소는 현지어 화면도 저장해두기\n기사님에게 보여줄 때 영문 주소보다 빠를 때가 많음\n\n도착해서 번역기 찾으면 늦음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgsVS4DGzCT",
-      "views": 0,
+      "views": 139,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -143,7 +161,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17999920083051189",
@@ -153,7 +171,7 @@
       "format": "short_observation",
       "text": "먼저 연락하는 건 괜찮은데\n언제나 나만 먼저인 건 신경 쓰임\n횟수보다 그 느낌이 문제인 듯",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgrfAmMkS57",
-      "views": 0,
+      "views": 141,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -161,7 +179,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18122131288992975",
@@ -171,7 +189,7 @@
       "format": "fortune_reflection",
       "text": "오늘 별자리 상위권 양자리·사자자리·사수자리\n돈 얘기부터 볼지 관계부터 볼지\n그날 관심사가 먼저 드러나는 듯",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgoc94ZDU07",
-      "views": 0,
+      "views": 250,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -179,7 +197,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18125125873955122",
@@ -189,7 +207,7 @@
       "format": "short_observation",
       "text": "엄청 좋은 하루까진 아니어도\n싫은 일 하나 미루지 않고 끝냈으면 됐음\n오늘 운은 그 정도면 충분",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgnZG89HAds",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -197,7 +215,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18153707278569257",
@@ -207,7 +225,7 @@
       "format": "short_observation",
       "text": "사과를 들었는데도 마음이 안 풀리면\n더 얘기하고 싶은 건지\n시간이 필요한 건지부터 구분하기 어렵다",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgl24wdDil4",
-      "views": 0,
+      "views": 5,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -215,7 +233,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18110789315195269",
@@ -225,7 +243,7 @@
       "format": "lotto_result",
       "text": "1253회 당첨번호 나왔다\n\n6 · 12 · 16 · 20 · 32 · 41 +  18\n\n1등 16명 · 1인당 16.8억원\n\n별별운세 추천번호는 최고 2개 적중 (핫·콜드 반반)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DglG-KMFIfg",
-      "views": 0,
+      "views": 894,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -233,7 +251,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18657942958037716",
@@ -243,7 +261,7 @@
       "format": "short_observation",
       "text": "장보기 목록은 물건 이름만 쓰지 말고\n냉장·냉동·생활용품 순으로 묶기\n\n매장을 되돌아가는 횟수가 줄어듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgg7lDjFD6r",
-      "views": 0,
+      "views": 275,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -251,7 +269,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18114365816282831",
@@ -261,7 +279,7 @@
       "format": "fortune_question",
       "text": "별자리 운세 볼 때\n잘될 일보다 조심할 부분부터 읽는 사람?\n오늘 양자리 흐름부터 살펴봄",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DggGMBYiTJp",
-      "views": 0,
+      "views": 168,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -269,7 +287,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18360819685170792",
@@ -279,7 +297,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 25개 중\n2만원 아래 상품만 골라봄\n\n· 이니스프리 노세범 미네랄 파우더 5g 9,900원\n· 인라이프 국내 제조 ZooPark 포켓용 핫… 9,900원\n· 고추장진미채 11,900원\n\n뭐가 제일 쓸모 있어 보임?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgdFOcJIGTv",
-      "views": 0,
+      "views": 34,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -287,7 +305,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18127532374933242",
@@ -297,7 +315,7 @@
       "format": "short_observation",
       "text": "계좌이체할 때 메모에 용도 적어두기\n몇 달 뒤 거래내역만 봐도 바로 기억남\n\n숫자만 남으면 진짜 아무 생각도 안 남",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgbE3c2lFY1",
-      "views": 0,
+      "views": 115,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -305,7 +323,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17982473471918930",
@@ -315,7 +333,7 @@
       "format": "easy_question",
       "text": "내 얘기를 기억해주는 사람\n내 기분을 먼저 알아채는 사람\n둘 중 어느 순간에 마음이 더 감?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgZy_Armwy4",
-      "views": 0,
+      "views": 6,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -323,7 +341,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18383063347243860",
@@ -333,7 +351,7 @@
       "format": "astro_context",
       "text": "오늘은 무신\n운세 읽기 전에 오늘 마음에 걸리는 일 하나 떠올려봄\n무슨 항목부터 볼지가 달라짐",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgWbT0xjE1D",
-      "views": 0,
+      "views": 111,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -341,7 +359,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17941371966128321",
@@ -351,7 +369,7 @@
       "format": "easy_question",
       "text": "일주일 중 제일 좋아하는 순간\n금요일 밤 vs 토요일 아침\n아직 아무것도 안 했다는 게 좋음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgVVn6nmqbx",
-      "views": 0,
+      "views": 274,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -359,7 +377,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18134760166893897",
@@ -369,7 +387,7 @@
       "format": "easy_question",
       "text": "연락 횟수는 그대로인데 말투가 달라지면\n바로 물어봄 vs 조금 더 지켜봄\n어느 쪽이 덜 후회할까",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgT0Dm_juLv",
-      "views": 0,
+      "views": 162,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -377,7 +395,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18101529419658585",
@@ -387,7 +405,7 @@
       "format": "lotto_result",
       "text": "1252회 당첨번호 나왔다\n\n9 · 19 · 23 · 28 · 33 · 44 +  43\n\n1등 16명 · 1인당 17.6억원\n\n별별운세 추천번호는 최고 2개 적중 (핫넘버 중심)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgTCrMMD4aw",
-      "views": 0,
+      "views": 183,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
@@ -395,7 +413,7 @@
       "shares": 0,
       "score": 4,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17973318621194818",
@@ -405,7 +423,7 @@
       "format": "easy_question",
       "text": "연락이 늦으면\n서운하다고 바로 말하는 편 vs 아무렇지 않은 척 기다리는 편\n어느 쪽임?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgHQXYSERAk",
-      "views": 0,
+      "views": 56,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -413,7 +431,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18116853014271535",
@@ -423,7 +441,7 @@
       "format": "fortune_question",
       "text": "오늘 별자리 상위권은\n양자리·사자자리·사수자리\n셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgEUtJbmohm",
-      "views": 0,
+      "views": 274,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -431,7 +449,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18100416221110896",
@@ -441,7 +459,7 @@
       "format": "short_observation",
       "text": "오래 기다리던 일보다\n뜻밖에 비어버린 한 시간이\n더 반가운 날이 있음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgDY3C3nQVK",
-      "views": 0,
+      "views": 115,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -449,7 +467,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18030153590878344",
@@ -459,7 +477,7 @@
       "format": "short_observation",
       "text": "낮엔 14도였는데 지금 2도\n일교차 뭐지",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgDQes9Cc3d",
-      "views": 0,
+      "views": 127,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -467,7 +485,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18076546760589611",
@@ -477,7 +495,7 @@
       "format": "easy_question",
       "text": "내가 한 말을 세세히 기억해주는 사람 vs 지금 기분을 바로 알아봐주는 사람\n어느 쪽에서 더 사랑받는 느낌 듦?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgBslgSmygF",
-      "views": 0,
+      "views": 142,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -485,7 +503,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18510254317098048",
@@ -495,7 +513,7 @@
       "format": "lotto_result",
       "text": "1251회 당첨번호 나왔다\n\n14 · 18 · 19 · 29 · 40 · 45 +  1\n\n1등 14명 · 1인당 20.7억원\n\n별별운세 추천번호는 최고 2개 적중 (출현 평균대)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgA7TwHFuY-",
-      "views": 0,
+      "views": 971,
       "likes": 3,
       "replies": 1,
       "reposts": 0,
@@ -503,7 +521,7 @@
       "shares": 0,
       "score": 5,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18141557608667858",
@@ -513,7 +531,7 @@
       "format": "fortune_question",
       "text": "오늘 토끼띠가 1위래\n1위면 뭐 어쩌냐고?\n미뤄둔 거 하나 시작할 핑계로 쓰면 됨",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df8pWNkEfE_",
-      "views": 0,
+      "views": 17,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -521,7 +539,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17980515899932751",
@@ -531,7 +549,7 @@
       "format": "useful_note",
       "text": "건전지는 새것과 쓴 것을 같은 통에 넣지 않기\n통 두 개만 나눠도 매번 잔량 확인할 필요가 없음\n\n왜 진작 안 나눴나 싶었음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df7ctE8ltqt",
-      "views": 0,
+      "views": 222,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -539,7 +557,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17886130464628652",
@@ -549,7 +567,7 @@
       "format": "short_observation",
       "text": "버릴지 고민되는 물건은 바로 결정하지 말고\n상자 하나에 모아 날짜 적어두기\n한 달간 안 찾으면 보내기 쉬워짐",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df7KbOXEdvF",
-      "views": 0,
+      "views": 139,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -557,7 +575,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18042646355902556",
@@ -567,7 +585,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 24개 중\n생활용품 쪽만 모아봄\n\n· 쏘픽 일회용 마스크 대형 9,340원\n· 잘풀리는집 리얼실키 천연펄프 미용티슈 2겹 10,000원\n· 브랜든 멀티 행잉 오거나이저 44,450원\n\n이 중에 가격 괜찮아 보이는 거 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df6GFOnDc1D",
-      "views": 0,
+      "views": 6,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -575,7 +593,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18111577235628080",
@@ -585,7 +603,7 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 쥐·용·뱀띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df3j6VZlCLA",
-      "views": 0,
+      "views": 153,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -593,7 +611,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18397335877167774",
@@ -603,7 +621,7 @@
       "format": "useful_note",
       "text": "물건 하나 사면 비슷한 것 하나 내보내기\n옷이나 컵처럼 계속 늘어나는 물건에 특히 잘 먹힘\n\n수납장을 더 사는 것보다 먼저 할 일",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df2ViI9EVq_",
-      "views": 0,
+      "views": 109,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -611,7 +629,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17982378336130108",
@@ -621,7 +639,7 @@
       "format": "useful_note",
       "text": "냉동실은 종류별로 칸만 나눠도 편함\n고기·간편식·얼린 재료처럼 세 구역이면 충분\n\n봉투 뒤집다가 손 시릴 일이 줄어듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df2ClHYlQVj",
-      "views": 0,
+      "views": 13,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -629,7 +647,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18111801776218548",
@@ -639,7 +657,7 @@
       "format": "easy_question",
       "text": "칭찬 들을 때 더 좋은 말\n예쁘다 멋지다 vs 오늘 한 행동 진짜 좋았다\n구체적인 칭찬은 오래 기억남",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Df1EZ86ESSZ",
-      "views": 0,
+      "views": 73,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -647,7 +665,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18109984250635505",
@@ -657,7 +675,7 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 양·개·말띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfyOcf8oHBM",
-      "views": 0,
+      "views": 242,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -665,7 +683,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17947427913359616",
@@ -675,7 +693,7 @@
       "format": "easy_question",
       "text": "다들 냉장고에 몇 년째 자리만 지키는 소스 있음?\n나는 굴소스\n샀는데 두 번 씀",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfxJhUPmqo8",
-      "views": 0,
+      "views": 307,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -683,7 +701,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17921264922464140",
@@ -693,7 +711,7 @@
       "format": "easy_question",
       "text": "깜짝 이벤트 좋아하는 사람 vs 미리 알려줘야 마음 편한 사람\n놀라게 해주는 게 모두에게 선물은 아니더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dfvo0wNkfqw",
-      "views": 0,
+      "views": 42,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -701,7 +719,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18017563124973919",
@@ -711,7 +729,7 @@
       "format": "lotto_result",
       "text": "1250회 당첨번호 나왔다\n\n1 · 5 · 18 · 23 · 27 · 28 +  8\n\n1등 9명 · 1인당 31억원\n\n별별운세 추천번호는 최고 2개 적중 (핫·콜드 반반)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfuyIwdGp6g",
-      "views": 0,
+      "views": 938,
       "likes": 4,
       "replies": 2,
       "reposts": 0,
@@ -719,7 +737,7 @@
       "shares": 0,
       "score": 8,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18020351435975115",
@@ -729,15 +747,15 @@
       "format": "lotto_teaser",
       "text": "지난 회차 우리 추천번호 최고 3개 맞았다\n3개면 5등은 됐다\n\n그래도 성적표는 지우지 않고 그대로 둠",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DftHWrTFAi7",
-      "views": 0,
+      "views": 211,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 2,
+      "click_rate": 0.95
     },
     {
       "id": "17899165872417756",
@@ -747,15 +765,15 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 개·양·돼지띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfqkccBjIa_",
-      "views": 0,
+      "views": 962,
       "likes": 2,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 4,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 1,
+      "click_rate": 0.1
     },
     {
       "id": "18160645465516123",
@@ -765,7 +783,7 @@
       "format": "useful_note",
       "text": "비슷하게 생긴 충전선이 많으면\n작은 스티커에 기기 이름 써서 양쪽 끝에 붙이기\n\n서랍 뒤지는 시간이 생각보다 많이 줄어듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfpX8-iFdnv",
-      "views": 0,
+      "views": 1730,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -773,7 +791,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17921417592253687",
@@ -783,7 +801,7 @@
       "format": "useful_note",
       "text": "앱 알림이 너무 많으면 전부 끄지 말고\n결제·배송·사람이 보낸 메시지만 남기기\n\n중요한 알림이 광고 사이에 묻히는 게 문제",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfpFohhFHFn",
-      "views": 0,
+      "views": 481,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -791,7 +809,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17913971061483434",
@@ -801,7 +819,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 25개 중\n가격 낮은 상품 3개만 적어봄\n\n· [로켓프레시] 고래사어묵 가정용 하얀꼬치 어… 5,890원\n· 홈플래닛 알카라인 AAA건전지 8,590원\n· 크리넥스 안심 3겹 뽑아쓰는 천연펄프 키친타… 8,800원\n\n이 중에 원래 사려던 거 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfoB3hoHA8o",
-      "views": 0,
+      "views": 113,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -809,7 +827,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18376764862243892",
@@ -819,7 +837,7 @@
       "format": "fortune_question",
       "text": "운세 안 좋으면 안 믿고\n좋으면 슬쩍 믿는 편\n다들 솔직히 그렇지 않음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DflWJmhlLP2",
-      "views": 0,
+      "views": 351,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -827,7 +845,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18182428498436911",
@@ -837,7 +855,7 @@
       "format": "useful_note",
       "text": "매달 반복되는 납부일이나 점검일\n기억하려 하지 말고 달력에 반복 일정으로 한 번만 등록\n\n기억력보다 알림이 믿을 만함",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfkLnxbESR1",
-      "views": 0,
+      "views": 681,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -845,7 +863,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17939341545403656",
@@ -855,7 +873,7 @@
       "format": "useful_note",
       "text": "종이 문서 급하게 보낼 때\n그냥 사진 찍지 말고 휴대폰 문서 스캔 기능 쓰기\n\n그림자랑 기울기 자동으로 잡혀서 훨씬 깔끔함",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dfj7iPgFr1_",
-      "views": 0,
+      "views": 904,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -863,7 +881,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18023542115946228",
@@ -873,7 +891,7 @@
       "format": "easy_question",
       "text": "같이 살면 제일 먼저 맞춰야 하는 것\n청소 기준 vs 수면 시간 vs 돈 쓰는 방식\n나는 수면 시간에 한 표",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfjARePkSoU",
-      "views": 0,
+      "views": 216,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -881,7 +899,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17956566528296193",
@@ -891,7 +909,7 @@
       "format": "fortune_reflection",
       "text": "오늘 게자리가 1위래\n좋게 나온 운세는 믿는 게 이득이라는 쪽",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfgLJUvCfl1",
-      "views": 0,
+      "views": 530,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -899,7 +917,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18119967130960577",
@@ -909,7 +927,7 @@
       "format": "short_observation",
       "text": "전자레인지 안 냄새는\n레몬 반 개 넣고 2분 돌리면 사라짐\n이거 알고 나서 편해짐",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DffGDa-kbWC",
-      "views": 0,
+      "views": 1564,
       "likes": 2,
       "replies": 1,
       "reposts": 0,
@@ -917,7 +935,7 @@
       "shares": 0,
       "score": 4,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17911820457665266",
@@ -927,15 +945,15 @@
       "format": "easy_question",
       "text": "질투 나면 티 내는 편 vs 아무렇지 않은 척하는 편\n숨긴다고 사라지는 건 아닌데 말 꺼내기도 어렵더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfdkGH6iXmj",
-      "views": 0,
+      "views": 586,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 1,
+      "click_rate": 0.17
     },
     {
       "id": "18150108091675810",
@@ -945,7 +963,7 @@
       "format": "lotto_result",
       "text": "1249회 당첨번호 나왔다\n\n2 · 11 · 16 · 25 · 34 · 35 +  14\n\n1등 14명 · 1인당 20.3억원\n\n별별운세 추천번호는 최고 3개 적중 (출현 평균대)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfcvQ-tkVnE",
-      "views": 0,
+      "views": 1126,
       "likes": 3,
       "replies": 1,
       "reposts": 0,
@@ -953,7 +971,7 @@
       "shares": 0,
       "score": 5,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18032721500689072",
@@ -963,15 +981,15 @@
       "format": "lotto_teaser",
       "text": "이번 회차 제외수 9개 뽑아뒀다\n최근 7회에 두 번 이상 나온 번호들",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfbCt_NDaPc",
-      "views": 0,
+      "views": 1152,
       "likes": 2,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 4,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 13,
+      "click_rate": 1.13
     },
     {
       "id": "18029465936864163",
@@ -981,7 +999,7 @@
       "format": "short_observation",
       "text": "오늘은 갑신일, 목 기운이 도는 날\n순위보다 내 금전운이 더 궁금함",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfYhKmVlhdP",
-      "views": 0,
+      "views": 19,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -989,7 +1007,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18062579642534182",
@@ -999,7 +1017,7 @@
       "format": "useful_note",
       "text": "휴대폰 분실 찾기 기능\n잃어버린 뒤 켜는 건 늦으니까 설정에서 지금 한 번 확인\n\n막상 필요할 때 꺼져 있으면 진짜 막막함",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfXYDNHFIBl",
-      "views": 0,
+      "views": 119,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1007,7 +1025,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17876109549596960",
@@ -1017,7 +1035,7 @@
       "format": "useful_note",
       "text": "2단계 인증 켰으면 복구 코드도 챙겨두기\n휴대폰 잃어버렸을 때 마지막 탈출구임\n\n사진첩 말고 잠금되는 곳에 보관",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfXBnQ2nFH_",
-      "views": 0,
+      "views": 117,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1025,7 +1043,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17909572212330675",
@@ -1035,7 +1053,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 27개 중\n2만원 아래 상품만 골라봄\n\n· 로시앤로우 주니어 롱/숏 기장 옆핀턱 와이드… 17,890원\n· 제거죠스 미생물 효소 배수구 냄새 제거제 18,890원\n· 코멧 니트릴장갑 블랙 6,990원\n\n뭐가 제일 쓸모 있어 보임?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfV8T2vFRvA",
-      "views": 0,
+      "views": 12,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1043,7 +1061,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18134224861780536",
@@ -1053,7 +1071,7 @@
       "format": "fortune_reflection",
       "text": "오늘 쥐띠가 12위래\n꼴찌라고 겁줄 생각은 없고\n큰 결정 하나만 다시 보는 날로 쓰자",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfTW0-qjoCB",
-      "views": 0,
+      "views": 83,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1061,7 +1079,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17929936557186044",
@@ -1071,7 +1089,7 @@
       "format": "useful_note",
       "text": "비밀번호를 메모장에 적어두는 대신\n기기 기본 비밀번호 관리자를 쓰면 자동완성까지 됨\n\n사이트마다 다르게 만드는 게 핵심",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfSMh3uG5fM",
-      "views": 0,
+      "views": 230,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1079,7 +1097,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17939933778147303",
@@ -1089,7 +1107,7 @@
       "format": "useful_note",
       "text": "메일함 정리할 때 하나씩 지우지 말고\n보낸 사람 이름으로 검색해서 광고 메일을 묶어서 정리\n\n십 분이면 숫자가 확 줄어듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfR08U4li8-",
-      "views": 0,
+      "views": 34,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1097,7 +1115,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18203582824378813",
@@ -1107,7 +1125,7 @@
       "format": "easy_question",
       "text": "데이트 비용\n정확히 나누는 게 편하다 vs 번갈아 자연스럽게 내는 게 편하다\n금액보다 방식이 맞는 게 중요하더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfQ6cJwkYEQ",
-      "views": 0,
+      "views": 145,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1115,7 +1133,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18289524277291095",
@@ -1125,7 +1143,7 @@
       "format": "fortune_reflection",
       "text": "1위 쥐띠보다 더 궁금한 거\n내 띠가 상위권인지 하위권인지",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfOIJwAmi7V",
-      "views": 0,
+      "views": 162,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1133,7 +1151,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17975847735174459",
@@ -1143,7 +1161,7 @@
       "format": "easy_question",
       "text": "냉장고 열고 5초간 멍때리다가\n그냥 닫는 거 나만 함?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfNDkDXEVCg",
-      "views": 0,
+      "views": 126,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1151,7 +1169,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18115473596038043",
@@ -1161,15 +1179,15 @@
       "format": "easy_question",
       "text": "사람들 앞에서도 애정 표현 자연스러운 편 vs 둘만 있을 때만 하는 편\n마음 크기랑은 상관없는데 은근 오해 생김",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfLgcgcEaaJ",
-      "views": 0,
+      "views": 430,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
       "shares": 0,
       "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0
+      "link_clicks": 2,
+      "click_rate": 0.47
     },
     {
       "id": "18123797992929525",
@@ -1179,7 +1197,7 @@
       "format": "lotto_result",
       "text": "1248회 당첨번호 나왔다\n\n16 · 18 · 27 · 36 · 38 · 42 +  22\n\n1등 15명 · 1인당 19.3억원\n\n별별운세 추천번호는 최고 1개 적중 (핫넘버 중심)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfKp3lNlkFj",
-      "views": 0,
+      "views": 1459,
       "likes": 4,
       "replies": 1,
       "reposts": 0,
@@ -1187,7 +1205,7 @@
       "shares": 0,
       "score": 6,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18157097209519226",
@@ -1197,7 +1215,7 @@
       "format": "fortune_reflection",
       "text": "생년월일 넣고 보는 운세에서\n나는 전체운보다 금전운부터 누름",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfGcpzAFFlL",
-      "views": 0,
+      "views": 141,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1205,7 +1223,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18172180579466002",
@@ -1215,7 +1233,7 @@
       "format": "useful_note",
       "text": "보내기 어려운 메시지는 메모장에 먼저 쓰고\n상대를 벌주려는 문장 하나만 지운 뒤 보내기\n할 말은 남기고 상처만 줄일 수 있음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfE10RPkRDT",
-      "views": 0,
+      "views": 7,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1223,7 +1241,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18112322408129378",
@@ -1233,7 +1251,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스에서\n2만원 아래 생필품만 세 개 골라봄\n\n· 일리윤 MD 레드이치 케어크림 18,700원\n· 닥터에이지 더마 시카 리페어 토너패드 18,900원\n· [로켓프레시] 브로컬리 믹스 (냉동) 9,000원\n\n집에 마침 떨어진 거 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfD28M1Dk2k",
-      "views": 0,
+      "views": 9,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1241,7 +1259,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18110697095623915",
@@ -1251,7 +1269,7 @@
       "format": "short_observation",
       "text": "순위가 낮다고 하루가 망하는 건 아니고\n한 번 더 확인하고 가라는 날 정도로 봄",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DfBOngcFYdn",
-      "views": 0,
+      "views": 32,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1259,7 +1277,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17888502063620849",
@@ -1269,7 +1287,7 @@
       "format": "useful_note",
       "text": "친구의 부탁을 거절해야 할 때\n미안함 때문에 애매하게 미루지 말고 가능한 범위를 말하기\n오늘은 어렵고 금요일엔 도와줄 수 있어",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De_kzwjmyli",
-      "views": 0,
+      "views": 21,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1277,7 +1295,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18049128632820762",
@@ -1287,7 +1305,7 @@
       "format": "easy_question",
       "text": "기념일 크게 챙기기 vs 평소 작은 거 자주 챙기기\n하나만 고르면 뭐가 더 좋음?\n은근 취향 많이 갈리더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De-rKA-iap0",
-      "views": 0,
+      "views": 54,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1295,7 +1313,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17876766288582005",
@@ -1305,7 +1323,7 @@
       "format": "short_observation",
       "text": "좋은 운은 기다리는 것보다\n오늘 할 일 하나 정하는 데 쓰는 게 낫더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De7-CiMFAgl",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1313,7 +1331,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17909493774576634",
@@ -1323,7 +1341,7 @@
       "format": "short_observation",
       "text": "퇴근하고 집 오면 아무것도 하기 싫은데\n또 내일 되면 뭐라도 사고 있음\n인간은 반복하는 존재",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De6-78KFKjC",
-      "views": 0,
+      "views": 127,
       "likes": 1,
       "replies": 0,
       "reposts": 0,
@@ -1331,7 +1349,7 @@
       "shares": 0,
       "score": 1,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18079892942399719",
@@ -1341,7 +1359,7 @@
       "format": "short_observation",
       "text": "택배 오는 날이 제일 설레는데\n막상 뜯으면 '아 맞다 이거 샀었지'\n기억을 못 함",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De6zmwaIL8T",
-      "views": 0,
+      "views": 131,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1349,7 +1367,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18193903258405431",
@@ -1359,7 +1377,7 @@
       "format": "easy_question",
       "text": "힘든 일 말했을 때\n괜찮다고 안아주는 말 vs 같이 해결책 찾아주는 행동\n지금 더 필요한 건 어느 쪽임?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De5Zl7pmdOe",
-      "views": 0,
+      "views": 57,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1367,7 +1385,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18131569825856506",
@@ -1377,7 +1395,7 @@
       "format": "lotto_result",
       "text": "1247회 당첨번호 나왔다\n\n8 · 14 · 21 · 22 · 42 · 45 +  24\n\n1등 8명 · 1인당 36.4억원\n\n별별운세 추천번호는 최고 2개 적중 (핫·콜드 반반)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De4eviKlKEc",
-      "views": 0,
+      "views": 520,
       "likes": 3,
       "replies": 1,
       "reposts": 0,
@@ -1385,7 +1403,7 @@
       "shares": 0,
       "score": 5,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18337427827274414",
@@ -1395,7 +1413,7 @@
       "format": "short_observation",
       "text": "태양은 지금 전갈자리 쪽\n오늘은 게자리 흐름이 앞에 나왔네",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/De0SPmJEXU5",
-      "views": 0,
+      "views": 202,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1403,7 +1421,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17885454306652522",
@@ -1413,7 +1431,7 @@
       "format": "useful_note",
       "text": "사과는 미안해 뒤가 더 중요함\n내 행동 때문에 네가 기다리게 된 게 미안해\n무엇을 이해했는지 보여주면 같은 말도 다르게 들림",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeyqEbcFcyS",
-      "views": 0,
+      "views": 154,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1421,7 +1439,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17942663244368706",
@@ -1449,7 +1467,7 @@
       "format": "astro_context",
       "text": "달은 지금 상현달\n오늘 별자리 순위가 평소랑 좀 다르게 나옴",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DevIYpvoE9H",
-      "views": 0,
+      "views": 252,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -1457,7 +1475,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18147791551560648",
@@ -1467,7 +1485,7 @@
       "format": "useful_note",
       "text": "감정이 커졌을 때 대화 중단 규칙을 미리 정해두기\n쉬자는 말이 끝내자는 뜻은 아니고\n언제 다시 이야기할지도 같이 정하기",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DetgoR5G8ZZ",
-      "views": 0,
+      "views": 261,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1475,7 +1493,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17888973648476231",
@@ -1485,7 +1503,7 @@
       "format": "easy_question",
       "text": "약속 잡을 때\n날짜부터 딱 정하는 사람 vs 분위기 보고 천천히 정하는 사람\n너무 다르면 시작부터 힘듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Desm_Dnjg3a",
-      "views": 0,
+      "views": 5,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1493,7 +1511,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17912193708478893",
@@ -1503,7 +1521,7 @@
       "format": "fortune_question",
       "text": "오늘 별자리 상위권은\n쌍둥이자리·물병자리·천칭자리\n셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dep8Ghxj2iG",
-      "views": 0,
+      "views": 7,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1511,7 +1529,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18122830091291857",
@@ -1521,7 +1539,7 @@
       "format": "easy_question",
       "text": "상대가 힘들다고 할 때\n위로 먼저 vs 해결책 먼저\n이 차이로 은근히 서운해짐",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DenWBHJD5MS",
-      "views": 0,
+      "views": 134,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1529,7 +1547,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18397024234162086",
@@ -1539,7 +1557,7 @@
       "format": "lotto_result",
       "text": "1246회 당첨번호 나왔다\n\n16 · 22 · 23 · 24 · 27 · 28 +  6\n\n1등 16명 · 1인당 18.8억원\n\n별별운세 추천번호는 최고 2개 적중 (전 구간 균형)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Demajq4m4Ua",
-      "views": 0,
+      "views": 380,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1547,7 +1565,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18031645478911186",
@@ -1557,7 +1575,7 @@
       "format": "lotto_teaser",
       "text": "이번 회차 제외수 11개 뽑아뒀다\n최근 7회에 두 번 이상 나온 번호들",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dekz9kImfYc",
-      "views": 0,
+      "views": 1564,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1565,7 +1583,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18080793365443165",
@@ -1575,7 +1593,7 @@
       "format": "fortune_reflection",
       "text": "오늘 뱀띠가 12위래\n꼴찌라고 겁줄 생각은 없고\n큰 결정 하나만 다시 보는 날로 쓰자",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeiOwueEQQ6",
-      "views": 0,
+      "views": 34,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1583,7 +1601,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18076499972460828",
@@ -1593,7 +1611,7 @@
       "format": "useful_note",
       "text": "약속을 취소해야 한다면 미안하다는 말에서 끝내지 말고\n다음 가능한 날짜 하나를 같이 제안하기\n관계를 미루는 게 아니라는 신호가 됨",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DegmwGQkXKc",
-      "views": 0,
+      "views": 224,
       "likes": 1,
       "replies": 0,
       "reposts": 0,
@@ -1601,7 +1619,7 @@
       "shares": 0,
       "score": 1,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18115477814043838",
@@ -1611,7 +1629,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 28개 중\n가격 낮은 상품 3개만 적어봄\n\n· ELLE PARIS 여성용 데일리 긴팔 터틀… 7,490원\n· 유니프랜드 라이트 에어 피치웜 9부 내의 상… 9,900원\n· 밀크바오밥 베이비앤키즈 컨디셔너 10,100원\n\n이 중에 원래 사려던 거 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DefrBU4IP9j",
-      "views": 0,
+      "views": 8,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1619,7 +1637,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17907293415571860",
@@ -1629,7 +1647,7 @@
       "format": "fortune_reflection",
       "text": "1위 용띠보다 더 궁금한 거\n내 띠가 상위권인지 하위권인지",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DedK8YPmLfU",
-      "views": 0,
+      "views": 182,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1637,7 +1655,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17912225271538747",
@@ -1647,7 +1665,7 @@
       "format": "useful_note",
       "text": "고맙다는 말은 구체적일수록 오래 남음\n고마워보다 아까 내 말 끝까지 들어줘서 고마워\n상대도 어떤 행동이 좋았는지 알 수 있음",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DecGafoG7Vb",
-      "views": 0,
+      "views": 184,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1655,7 +1673,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17883309735522754",
@@ -1665,7 +1683,7 @@
       "format": "easy_question",
       "text": "고민을 들었을 때 바로 해결책부터 말하기 전에\n지금은 들어주는 게 좋아, 같이 방법 찾는 게 좋아?\n한 번 물으면 엇갈림이 많이 줄어듦",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DebvfnKm9VQ",
-      "views": 0,
+      "views": 101,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -1673,7 +1691,7 @@
       "shares": 0,
       "score": 0,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18413054779081746",
@@ -1683,7 +1701,7 @@
       "format": "easy_question",
       "text": "연인 친구들 모임에 같이 가는 거 좋아함?\n새로운 면을 봐서 좋다 vs 신경 쓸 게 많아 피곤하다\n난 모임 성격 따라 다름",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Deayvmgmx5x",
-      "views": 0,
+      "views": 39,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1691,7 +1709,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18018946157941658",
@@ -1701,7 +1719,7 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 말·토끼·돼지띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeYB-28mOj2",
-      "views": 0,
+      "views": 752,
       "likes": 5,
       "replies": 3,
       "reposts": 0,
@@ -1709,7 +1727,7 @@
       "shares": 0,
       "score": 11,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18214064137362708",
@@ -1719,7 +1737,7 @@
       "format": "short_observation",
       "text": "화분에 물 주는 걸 사흘 잊었는데\n아직 살아있다",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeW8X4UkQay",
-      "views": 0,
+      "views": 251,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -1727,7 +1745,7 @@
       "shares": 0,
       "score": 3,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18173439490457544",
@@ -1737,7 +1755,7 @@
       "format": "easy_question",
       "text": "하루 종일 짧게 자주 연락 vs 저녁에 한 번 길게 대화\n연락 횟수보다 서로 편한 리듬 찾는 게 더 어렵더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeVa5jZFFfH",
-      "views": 0,
+      "views": 221,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1745,7 +1763,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "17922490866440679",
@@ -1755,7 +1773,7 @@
       "format": "lotto_result",
       "text": "1245회 당첨번호 나왔다\n\n4 · 5 · 25 · 28 · 32 · 42 +  12\n\n1등 10명 · 1인당 30.1억원\n\n별별운세 추천번호는 최고 2개 적중 (출현 평균대)",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeUl4IZlVdi",
-      "views": 0,
+      "views": 590,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1763,7 +1781,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     },
     {
       "id": "18114639392041848",
@@ -1773,7 +1791,7 @@
       "format": "lotto_teaser",
       "text": "지난 회차 우리 추천번호 최고 2개 맞았다\n아쉽게 두 개\n\n그래도 성적표는 지우지 않고 그대로 둠",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeS7hwLlun8",
-      "views": 0,
+      "views": 75,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1781,27 +1799,183 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 0,
-      "click_rate": 0
-    },
-    {
-      "id": "17908295067558597",
-      "content_id": "a4f20677",
-      "timestamp": "2026-10-09T02:04:39+0000",
-      "type": "relation",
-      "format": "short_observation",
-      "text": "운세는 정답보다 핑계에 가까운 듯\n미뤄둔 연락 보내는 핑계 같은 거",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeQZMx9FFGZ",
-      "views": 0,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0
+      "click_rate": 0.0
     }
   ],
-  "campaign_clicks": {},
-  "content_clicks": {}
+  "campaign_clicks": {
+    "th_20261214_fortune": 2,
+    "th_20261213_relation": 1,
+    "th_20261211_fortune": 0,
+    "th_20261210_deal": 0,
+    "th_20261209_fortune": 8,
+    "th_20261208_relation": 0,
+    "th_20261207_fortune": 0,
+    "th_20261206_relation": 0,
+    "th_20261204_fortune": 0,
+    "th_20261203_deal": 0,
+    "th_20261201_relation": 0,
+    "th_20261130_fortune": 0,
+    "th_20261129_relation": 0,
+    "th_20261124_relation": 0,
+    "th_20261123_fortune": 0,
+    "th_20261122_relation": 0,
+    "th_20261120_fortune": 0,
+    "th_20261119_deal": 0,
+    "th_20261118_fortune": 0,
+    "th_20261117_relation": 0,
+    "th_20261116_fortune": 0,
+    "th_20261115_relation": 0,
+    "th_20261114_lotto": 2,
+    "th_20261113_fortune": 1,
+    "th_20261112_deal": 0,
+    "th_20261111_fortune": 0,
+    "th_20261110_relation": 0,
+    "th_20261109_fortune": 0,
+    "th_20261108_relation": 1,
+    "th_20261107_lotto": 13,
+    "th_20261106_fortune": 0,
+    "th_20261105_deal": 0,
+    "th_20261104_fortune": 0,
+    "th_20261103_relation": 0,
+    "th_20261102_fortune": 0,
+    "th_20261101_relation": 2,
+    "th_20261030_fortune": 0,
+    "th_20261029_deal": 0,
+    "th_20261028_fortune": 0,
+    "th_20261027_relation": 0,
+    "th_20261026_fortune": 0,
+    "th_20261025_relation": 0,
+    "th_20261023_fortune": 0,
+    "th_20261022_deal": 0,
+    "th_20261021_fortune": 0,
+    "th_20261020_relation": 0,
+    "th_20261019_fortune": 0,
+    "th_20261018_relation": 0,
+    "th_20261017_lotto": 0,
+    "th_20261016_fortune": 0,
+    "th_20261015_deal": 0,
+    "th_20261014_fortune": 0,
+    "th_20261013_relation": 0,
+    "th_20261012_fortune": 0,
+    "th_20261011_relation": 0,
+    "th_20261010_lotto": 0,
+    "th_20261009_fortune": 0,
+    "th_20261008_deal": 0,
+    "th_20261007_fortune": 0,
+    "th_20261006_relation": 0,
+    "th_20261005_fortune": 0,
+    "th_20261004_relation": 0,
+    "th_20261003_lotto": 0,
+    "th_20261002_fortune": 0,
+    "th_20261001_deal": 0,
+    "th_20260930_fortune": 0,
+    "th_20260929_relation": 0,
+    "th_20260928_fortune": 0,
+    "th_20260927_relation": 0,
+    "th_20260926_lotto": 0,
+    "th_20260925_fortune": 0,
+    "th_20260919_lotto": 0,
+    "th_20260918_fortune": 0,
+    "th_20260917_deal": 0,
+    "th_20260916_fortune": 0,
+    "th_20260915_relation": 0,
+    "th_20260914_fortune": 0,
+    "th_20260913_relation": 0,
+    "th_20260912_lotto": 0,
+    "th_20260911_fortune": 0,
+    "th_20260910_deal": 0,
+    "th_20260909_fortune": 0,
+    "th_20260908_deal": 0,
+    "th_20260907_fortune": 0,
+    "th_20260906_deal": 0,
+    "th_20260905_lotto": 0
+  },
+  "content_clicks": {
+    "ab20c3a9": 2,
+    "d118ed80": 1,
+    "451fa05e": 0,
+    "0e53cbf4": 0,
+    "a1078c68": 8,
+    "5b200a7a": 0,
+    "f363fda3": 0,
+    "bde72d02": 0,
+    "85da844f": 0,
+    "060eef36": 0,
+    "8c61b6f4": 0,
+    "5d52bc9f": 0,
+    "ad82af33": 0,
+    "97ee640a": 0,
+    "895e1047": 0,
+    "af2d7318": 0,
+    "2d76ddc8": 0,
+    "8d99a752": 0,
+    "6f373dab": 0,
+    "72537fc8": 0,
+    "3362d9cb": 0,
+    "9cc38e5e": 0,
+    "d4db8850": 2,
+    "f36513b8": 1,
+    "9cf96c6a": 0,
+    "b0357e1d": 0,
+    "df1f44af": 0,
+    "c9ab44ff": 0,
+    "57c6756b": 1,
+    "9eda1b7e": 13,
+    "574923a9": 0,
+    "e8f71cf8": 0,
+    "351bf908": 0,
+    "e239cfaf": 0,
+    "6c1bc3fe": 0,
+    "a6791df0": 2,
+    "b2bc0eb6": 0,
+    "64cb84c2": 0,
+    "98428b05": 0,
+    "661087a1": 0,
+    "41b229b4": 0,
+    "6f35571d": 0,
+    "f205ebbc": 0,
+    "f6b509c5": 0,
+    "67890144": 0,
+    "6f20a022": 0,
+    "9cd92568": 0,
+    "80f9d4a2": 0,
+    "af6309ec": 0,
+    "af21a747": 0,
+    "c2ccca3f": 0,
+    "8ab420d5": 0,
+    "f1486290": 0,
+    "559eb640": 0,
+    "14ebf5f6": 0,
+    "21b35f78": 0,
+    "a4f20677": 0,
+    "84e2a98f": 0,
+    "21630e37": 0,
+    "e041da7b": 0,
+    "5ca7a3eb": 0,
+    "4cccad7b": 0,
+    "668277d1": 0,
+    "be0ce01c": 0,
+    "4d7bb18e": 0,
+    "86baa78c": 0,
+    "8eba631c": 0,
+    "d1e81436": 0,
+    "c5d1edeb": 0,
+    "4872ea8b": 0,
+    "a908f789": 0,
+    "bd304b00": 0,
+    "0b4a0b72": 0,
+    "feda0138": 0,
+    "a1e569ec": 0,
+    "14a0c2dc": 0,
+    "faa151f5": 0,
+    "ddbbcb69": 0,
+    "7fe41754": 0,
+    "db4ef487": 0,
+    "e6118391": 0,
+    "4b3f0a61": 0,
+    "50ae8ec1": 0,
+    "8c72ddd1": 0,
+    "85eaddec": 0,
+    "fb3711fa": 0
+  }
 }

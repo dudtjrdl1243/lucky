@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-18T03:57:03+09:00",
+  "updated_at": "2026-12-19T03:47:18+09:00",
   "posts": [
+    {
+      "id": "18109099148365196",
+      "content_id": "0ebb9596",
+      "timestamp": "2026-12-18T01:26:55+0000",
+      "type": "fortune",
+      "format": "fortune_reflection",
+      "text": "오늘 원숭이띠가 12위래\n꼴찌라고 겁줄 생각은 없고\n큰 결정 하나만 다시 보는 날로 쓰자",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhEkhqkjpur",
+      "views": 296,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 1,
+      "click_rate": 0.34
+    },
     {
       "id": "18109541912378940",
       "content_id": "4ac86c23",
@@ -9,7 +27,7 @@
       "format": "useful_note",
       "text": "반복해서 만드는 문서는 빈 양식으로 하나 저장\n다음번엔 복사해서 내용만 바꾸기\n\n매달 같은 표를 처음부터 만들고 있었다면 추천",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhDBOR0lX3-",
-      "views": 458,
+      "views": 459,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -207,7 +225,7 @@
       "format": "fortune_question",
       "text": "오늘 상위권은 소·원숭이·닭띠\n이 셋 중 하나 있음?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgt9MnLFlyG",
-      "views": 2447,
+      "views": 2449,
       "likes": 13,
       "replies": 1,
       "reposts": 0,
@@ -243,7 +261,7 @@
       "format": "short_observation",
       "text": "먼저 연락하는 건 괜찮은데\n언제나 나만 먼저인 건 신경 쓰임\n횟수보다 그 느낌이 문제인 듯",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgrfAmMkS57",
-      "views": 141,
+      "views": 142,
       "likes": 1,
       "replies": 1,
       "reposts": 0,
@@ -261,7 +279,7 @@
       "format": "fortune_reflection",
       "text": "오늘 별자리 상위권 양자리·사자자리·사수자리\n돈 얘기부터 볼지 관계부터 볼지\n그날 관심사가 먼저 드러나는 듯",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dgoc94ZDU07",
-      "views": 252,
+      "views": 254,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1782,27 +1800,10 @@
       "score": 2,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "18018946157941658",
-      "content_id": "559eb640",
-      "timestamp": "2026-10-12T01:15:44+0000",
-      "type": "fortune",
-      "format": "fortune_question",
-      "text": "오늘 상위권은 말·토끼·돼지띠\n이 셋 중 하나 있음?",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DeYB-28mOj2",
-      "views": 752,
-      "likes": 5,
-      "replies": 3,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 11,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261218_fortune": 1,
     "th_20261217_deal": 0,
     "th_20261216_fortune": 2,
     "th_20261214_fortune": 2,
@@ -1893,6 +1894,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "0ebb9596": 1,
     "c715ff49": 0,
     "86fcb446": 2,
     "ab20c3a9": 2,

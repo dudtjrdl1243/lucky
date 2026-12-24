@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-24T04:54:17+09:00",
+  "updated_at": "2026-12-25T04:55:28+09:00",
   "posts": [
+    {
+      "id": "17960011236301347",
+      "content_id": "7f6e4b83",
+      "timestamp": "2026-12-24T11:31:58+0000",
+      "type": "daily",
+      "format": "useful_note",
+      "text": "업데이트를 계속 미룬 기기는\n중요한 작업 없는 날 하나 정해서 재시작까지 하기\n\n급할 때 자동 업데이트 걸리는 게 제일 곤란함",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhVGiaGFqMT",
+      "views": 410,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 0,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
+    {
+      "id": "18143767460494576",
+      "content_id": "20ac1eb4",
+      "timestamp": "2026-12-24T02:28:57+0000",
+      "type": "deal",
+      "format": "easy_question",
+      "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스에서\n2만원 아래 생필품만 세 개 골라봄\n\n· 카카오 크리스마스 데코키트 쿠키 14,500원\n· [로켓프레시] 칠레산 팔도 성게알 우니 5구… 17,190원\n· 하림 닭볶음탕용 (냉장) 7,270원\n\n집에 마침 떨어진 거 있음?",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhUIYqqDRgM",
+      "views": 17,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "17933543718184656",
       "content_id": "a8962130",
@@ -9,7 +45,7 @@
       "format": "fortune_reflection",
       "text": "오늘 황소자리가 1위래\n좋게 나온 운세는 믿는 게 이득이라는 쪽",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhRhobWDnG6",
-      "views": 259,
+      "views": 261,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -17,7 +53,7 @@
       "shares": 0,
       "score": 2,
       "link_clicks": 1,
-      "click_rate": 0.39
+      "click_rate": 0.38
     },
     {
       "id": "18015295469990052",
@@ -1764,45 +1800,10 @@
       "score": 2,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "17912193708478893",
-      "content_id": "9cd92568",
-      "timestamp": "2026-10-19T00:10:39+0000",
-      "type": "fortune",
-      "format": "fortune_question",
-      "text": "오늘 별자리 상위권은\n쌍둥이자리·물병자리·천칭자리\n셋 중 하나 있음?",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/Dep8Ghxj2iG",
-      "views": 7,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
-    },
-    {
-      "id": "18122830091291857",
-      "content_id": "80f9d4a2",
-      "timestamp": "2026-10-17T23:59:23+0000",
-      "type": "relation",
-      "format": "easy_question",
-      "text": "상대가 힘들다고 할 때\n위로 먼저 vs 해결책 먼저\n이 차이로 은근히 서운해짐",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DenWBHJD5MS",
-      "views": 134,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0.0
     }
   ],
   "campaign_clicks": {
+    "th_20261224_deal": 0,
     "th_20261223_fortune": 1,
     "th_20261222_relation": 0,
     "th_20261221_fortune": 0,
@@ -1898,6 +1899,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "20ac1eb4": 0,
     "a8962130": 1,
     "f1b376ed": 0,
     "62e7378e": 0,

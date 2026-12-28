@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-28T03:49:18+09:00",
+  "updated_at": "2026-12-29T08:45:02+09:00",
   "posts": [
+    {
+      "id": "18138931876761064",
+      "content_id": "6b5d7a04",
+      "timestamp": "2026-12-28T02:03:34+0000",
+      "type": "fortune",
+      "format": "fortune_reflection",
+      "text": "오늘 소·용·쥐띠가 상위권\n좋은 문장 하나 골라서\n오늘 할 일 옆에 적어두는 정도로 봄",
+      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DheYq2qDGE9",
+      "views": 115,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "score": 2,
+      "link_clicks": 0,
+      "click_rate": 0.0
+    },
     {
       "id": "18481627495138772",
       "content_id": "b6a9c385",
@@ -9,7 +27,7 @@
       "format": "short_observation",
       "text": "리모컨·손잡이 같은 데\n물티슈로만 닦지 말고 마른걸로 한 번 더\n안 그럼 자국 남더라",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhdRq0mmx2E",
-      "views": 383,
+      "views": 396,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -27,7 +45,7 @@
       "format": "short_observation",
       "text": "취향을 맞춰주는 게 고맙다가도\n가끔은 네가 좋아하는 것도 알고 싶음\n매번 아무거나라고 하면 어려운 이유",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DhbvgjBlNmh",
-      "views": 172,
+      "views": 173,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -639,7 +657,7 @@
       "format": "easy_question",
       "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 25개 중\n2만원 아래 상품만 골라봄\n\n· 이니스프리 노세범 미네랄 파우더 5g 9,900원\n· 인라이프 국내 제조 ZooPark 포켓용 핫… 9,900원\n· 고추장진미채 11,900원\n\n뭐가 제일 쓸모 있어 보임?",
       "permalink": "https://www.threads.com/@dudtjrdl1243/post/DgdFOcJIGTv",
-      "views": 35,
+      "views": 36,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
@@ -1114,8 +1132,8 @@
       "quotes": 0,
       "shares": 0,
       "score": 4,
-      "link_clicks": 1,
-      "click_rate": 0.1
+      "link_clicks": 0,
+      "click_rate": 0.0
     },
     {
       "id": "18160645465516123",
@@ -1782,27 +1800,10 @@
       "score": 0,
       "link_clicks": 0,
       "click_rate": 0.0
-    },
-    {
-      "id": "17942663244368706",
-      "content_id": "f6b509c5",
-      "timestamp": "2026-10-22T00:38:54+0000",
-      "type": "deal",
-      "format": "easy_question",
-      "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받을 수 있어요.\n\n오늘 골드박스 20개 중\n뷰티 쪽만 모아봄\n\n· 2+1 출시하자마자 1위 퓨어그램 모공이별 … 14,670원\n· 라로슈포제 시카플라스트 B5+ 밤 100ml… 41,000원\n\n이 중에 가격 괜찮아 보이는 거 있음?",
-      "permalink": "https://www.threads.com/@dudtjrdl1243/post/DexttlVjXnv",
-      "views": 0,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "score": 2,
-      "link_clicks": 0,
-      "click_rate": 0
     }
   ],
   "campaign_clicks": {
+    "th_20261228_fortune": 0,
     "th_20261227_relation": 0,
     "th_20261225_fortune": 0,
     "th_20261224_deal": 0,
@@ -1836,7 +1837,7 @@
     "th_20261116_fortune": 0,
     "th_20261115_relation": 0,
     "th_20261114_lotto": 2,
-    "th_20261113_fortune": 1,
+    "th_20261113_fortune": 0,
     "th_20261112_deal": 0,
     "th_20261111_fortune": 0,
     "th_20261110_relation": 0,
@@ -1901,6 +1902,7 @@
     "th_20260905_lotto": 0
   },
   "content_clicks": {
+    "6b5d7a04": 0,
     "224cae52": 0,
     "6dfb2d5e": 0,
     "20ac1eb4": 0,
@@ -1934,7 +1936,7 @@
     "3362d9cb": 0,
     "9cc38e5e": 0,
     "d4db8850": 2,
-    "f36513b8": 1,
+    "f36513b8": 0,
     "9cf96c6a": 0,
     "b0357e1d": 0,
     "df1f44af": 0,
